@@ -172,30 +172,30 @@ h2 {
     gap: 0.7rem;
 }
 
-.btn-agree {
+.btn-priority {
     background: #27ae60;
     color: #fff;
 }
 
-.btn-agree:hover {
+.btn-priority:hover {
     background: #219a52;
 }
 
-.btn-neutral {
+.btn-not-priority {
     background: #95a5a6;
     color: #fff;
 }
 
-.btn-neutral:hover {
+.btn-not-priority:hover {
     background: #7f8c8d;
 }
 
-.btn-disagree {
+.btn-against {
     background: #e74c3c;
     color: #fff;
 }
 
-.btn-disagree:hover {
+.btn-against:hover {
     background: #c0392b;
 }
 
@@ -259,15 +259,15 @@ h2 {
     border-left: 4px solid #ddd;
 }
 
-.detail-item.agree {
+.detail-item.priority {
     border-left-color: #27ae60;
 }
 
-.detail-item.neutral {
+.detail-item.not-priority {
     border-left-color: #95a5a6;
 }
 
-.detail-item.disagree {
+.detail-item.against {
     border-left-color: #e74c3c;
 }
 
@@ -291,9 +291,9 @@ h2 {
     font-weight: 600;
 }
 
-.detail-item .detail-meta .answer-label.agree { color: #27ae60; }
-.detail-item .detail-meta .answer-label.neutral { color: #95a5a6; }
-.detail-item .detail-meta .answer-label.disagree { color: #e74c3c; }
+.detail-item .detail-meta .answer-label.priority { color: #27ae60; }
+.detail-item .detail-meta .answer-label.not-priority { color: #95a5a6; }
+.detail-item .detail-meta .answer-label.against { color: #e74c3c; }
 
 @media (min-width: 500px) {
     .actions {
