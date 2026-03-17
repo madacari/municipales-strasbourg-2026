@@ -7,7 +7,7 @@ Des extraits de programmes sont présentés anonymement. L'utilisateur indique s
 ## Lancer le site
 
 ```bash
-cd "/Users/mcamargo/Code/Personal projects/Municipales Stasbourg 2026"
+cd "app/"
 python3 -m http.server 8081
 ```
 

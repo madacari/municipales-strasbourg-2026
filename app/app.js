@@ -146,7 +146,9 @@ function showResults() {
     }
 
     // Sort candidates by priority count descending
-    const sorted = [...candidates].sort((a, b) => scores[b].priority - scores[a].priority);
+    const sorted = [...candidates].sort((a, b) =>
+        scores[b].priority - scores[a].priority || scores[a].against - scores[b].against
+    );
     const topScore = scores[sorted[0]].priority;
 
     // Render summary
