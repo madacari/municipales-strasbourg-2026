@@ -137,7 +137,7 @@ function showResults() {
     const scores = {};
     const counts = {};
     for (const c of candidates) {
-        scores[c] = { agree: 0, neutral: 0, disagree: 0 };
+        scores[c] = { priority: 0, not_priority: 0, against: 0 };
         counts[c] = 0;
     }
     for (const a of answers) {
@@ -145,13 +145,13 @@ function showResults() {
         counts[a.candidate]++;
     }
 
-    // Sort candidates by agree count descending
-    const sorted = [...candidates].sort((a, b) => scores[b].agree - scores[a].agree);
-    const topScore = scores[sorted[0]].agree;
+    // Sort candidates by priority count descending
+    const sorted = [...candidates].sort((a, b) => scores[b].priority - scores[a].priority);
+    const topScore = scores[sorted[0]].priority;
 
     // Render summary
     resultsSummary.innerHTML = '';
-    const colors = { agree: '#27ae60', neutral: '#95a5a6', disagree: '#e74c3c' };
+    const colors = { priority: '#27ae60', not_priority: '#95a5a6', against: '#e74c3c' };
 
     for (let i = 0; i < sorted.length; i++) {
         const c = sorted[i];
@@ -162,19 +162,19 @@ function showResults() {
         const div = document.createElement('div');
         div.className = 'candidate-score' + (isTop ? ' top' : '');
 
-        const pctAgree = total > 0 ? (s.agree / total * 100) : 0;
-        const pctNeutral = total > 0 ? (s.neutral / total * 100) : 0;
-        const pctDisagree = total > 0 ? (s.disagree / total * 100) : 0;
+        const pctPriority = total > 0 ? (s.priority / total * 100) : 0;
+        const pctNotPriority = total > 0 ? (s.not_priority / total * 100) : 0;
+        const pctAgainst = total > 0 ? (s.against / total * 100) : 0;
 
         div.innerHTML = `
             <div class="name">${isTop ? '&#9733; ' : ''}${c}</div>
             <div class="score-bar-bg">
-                <div class="score-bar-fill" style="width: ${pctAgree}%; background: ${colors.agree};"></div>
+                <div class="score-bar-fill" style="width: ${pctPriority}%; background: ${colors.priority};"></div>
             </div>
             <div class="score-text">
-                <span style="color:${colors.agree}">J'adhère : ${s.agree}</span> &middot;
-                <span style="color:${colors.neutral}">NSP : ${s.neutral}</span> &middot;
-                <span style="color:${colors.disagree}">N'adhère pas : ${s.disagree}</span>
+                <span style="color:${colors.priority}">Prioritaire : ${s.priority}</span> &middot;
+                <span style="color:${colors.not_priority}">Pas prioritaire : ${s.not_priority}</span> &middot;
+                <span style="color:${colors.against}">Surtout pas : ${s.against}</span>
             </div>
         `;
         resultsSummary.appendChild(div);
@@ -183,19 +183,20 @@ function showResults() {
     // Render detail
     resultsDetail.innerHTML = '';
     const answerLabels = {
-        agree: "J'adhère",
-        neutral: "Ne se prononce pas",
-        disagree: "Je n'adhère pas"
+        priority: "Prioritaire",
+        not_priority: "Pas prioritaire",
+        against: "Surtout pas"
     };
 
     for (const a of answers) {
         const div = document.createElement('div');
-        div.className = `detail-item ${a.answer}`;
+        const cssClass = a.answer.replace('_', '-');
+        div.className = `detail-item ${cssClass}`;
         div.innerHTML = `
             <div class="detail-extrait">${a.text}</div>
             <div class="detail-meta">
                 <span class="candidate-name">${a.candidate}</span> &middot;
-                <span class="answer-label ${a.answer}">${answerLabels[a.answer]}</span>
+                <span class="answer-label ${cssClass}">${answerLabels[a.answer]}</span>
             </div>
         `;
         resultsDetail.appendChild(div);
