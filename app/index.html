@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Municipales Strasbourg 2026 - Trouvez votre candidat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Écran d'accueil -->
+        <div id="screen-welcome" class="screen active">
+            <h1>Municipales Strasbourg 2026</h1>
+            <p class="subtitle">Trouvez le candidat qui vous correspond</p>
+            <p class="description">
+                Vous allez évaluer des extraits de programmes de candidats aux élections municipales de Strasbourg 2026.
+                Les extraits sont présentés de manière anonyme : vous ne saurez pas quel candidat a proposé quoi.
+            </p>
+            <div id="info-box" class="info-box">
+                <p><strong>Candidats en lice :</strong> <span id="num-candidates">-</span></p>
+                <p><strong>Nombre maximum d'extraits par candidat :</strong> <span id="max-extraits">-</span></p>
+            </div>
+            <div class="input-group">
+                <label for="num-extraits">Combien d'extraits voulez-vous évaluer par candidat ?</label>
+                <input type="number" id="num-extraits" min="1" value="5">
+            </div>
+            <button id="btn-start" class="btn btn-primary" disabled>Commencer le questionnaire</button>
+        </div>
+
+        <!-- Écran questionnaire -->
+        <div id="screen-quiz" class="screen">
+            <div class="progress-bar-container">
+                <div id="progress-bar" class="progress-bar"></div>
+            </div>
+            <p id="progress-text" class="progress-text"></p>
+            <div id="extrait-card" class="card">
+                <p id="extrait-text" class="extrait-text"></p>
+            </div>
+            <div class="actions">
+                <button class="btn btn-agree" data-answer="agree">J'adhère</button>
+                <button class="btn btn-neutral" data-answer="neutral">Ne se prononce pas</button>
+                <button class="btn btn-disagree" data-answer="disagree">Je n'adhère pas</button>
+            </div>
+        </div>
+
+        <!-- Écran résultats -->
+        <div id="screen-results" class="screen">
+            <h1>Vos résultats</h1>
+            <div id="results-summary" class="results-summary"></div>
+            <h2>Détail par extrait</h2>
+            <div id="results-detail" class="results-detail"></div>
+            <button id="btn-restart" class="btn btn-primary">Recommencer</button>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

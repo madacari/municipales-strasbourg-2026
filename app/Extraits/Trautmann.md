@@ -1,0 +1,20 @@
+- Créer une grande gare urbaine en hauteur, structurée autour de mezzanines de services et d'accès direct aux quais, pour absorber l'augmentation du nombre de voyageurs et mieux connecter train, tram, bus, vélo et voiture
+- Transformer la M35 en lien urbain avec réduction progressive du trafic automobile, développement de transports en commun et création de continuités paysagères et piétonnes reliant les quartiers
+- Refondre le stationnement résidentiel avec des tarifs mensuels modulés selon les revenus et les zones, entre 5 et 20 euros
+- Maintenir la gratuité des 30 premières minutes de stationnement en voirie
+- Instaurer la gratuité des transports en commun pour les plus de 65 ans
+- Améliorer la desserte en bus dans tous les quartiers
+- Développer les parkings-relais
+- Développer les vélos en libre-service
+- Étendre le réseau de tram vers Schiltigheim, Bischheim et le sud du Neudorf
+- Appliquer l'objectif « 3-30-300 » : trois arbres visibles depuis chaque logement, 30 % de couverture arborée par quartier et un espace vert à moins de 300 mètres de chaque habitation
+- Végétaliser en priorité les abords des écoles, crèches, hôpitaux et Ehpad
+- Transformer les places trop minérales pour créer davantage d'ombre et d'îlots de fraîcheur
+- Déployer des refuges climatiques (parcs ombragés, églises…) accessibles en période de canicule dans chaque quartier
+- Mettre en place l'encadrement des loyers
+- Lutter contre les meublés touristiques de type Airbnb
+- Développer le bail réel solidaire pour faciliter l'accession à la propriété à prix abordable
+- Renforcer la présence d'éducateurs et de médiateurs de rue
+- Créer une brigade dédiée à la sécurité dans les transports
+- Augmenter les effectifs de la police municipale
+- Rétablir l'éclairage public dans toutes les rues

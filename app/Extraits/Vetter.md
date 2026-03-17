@@ -1,0 +1,21 @@
+- Créer des lieux d'accueil pour jeunes parents dans chaque quartier, accompagnant les familles de la déclaration de grossesse jusqu'à l'adolescence de l'enfant.
+- Instaurer un passeport du jeune citoyen permettant aux élèves de découvrir les institutions et l'histoire de Strasbourg, ainsi que les valeurs républicaines et européennes.
+- Investir 100 millions d'euros dans la rénovation des infrastructures sportives de la ville.
+- Réaliser un état des lieux complet des infrastructures sportives pour identifier et résoudre les problèmes de sécurité.
+- Remettre en état l'éclairage des terrains de sport, notamment ceux qui ne sont plus utilisables de nuit.
+- Rénover les gymnases en mauvais état, notamment le gymnase Herrade (chauffage défaillant, sanitaires hors service).
+- Soutenir le projet d'Arena pour le club de basket professionnel de Strasbourg.
+- Repenser l'accessibilité de la ville en concertation avec les personnes concernées, en passant d'une logique d'adaptation à une logique fonctionnelle des aménagements.
+- Candidater au Access City Award, distinction européenne récompensant la ville la plus accessible.
+- Créer des maisons intergénérationnelles logeant étudiants et personnes âgées sous le même toit, avec des loyers compétitifs pour les étudiants en échange de quelques heures passées avec les aînés.
+- Instaurer un abonnement mensuel de transports en commun à 1 euro pour les personnes de plus de 65 ans.
+- Investir dans la rénovation de logements étudiants, en priorité dans le quartier Starlette et la tour de chimie.
+- Rendre la BNU accessible 24h/24, ou à défaut la Médiathèque André-Malraux.
+- Créer un conseil des droits et devoirs pour les familles, comme étape de dialogue supplémentaire avant la justice.
+- Créer une charte d'amorçage pour soutenir l'entrepreneuriat des jeunes.
+- Travailler avec les banques locales et les Chambres de commerce pour faciliter l'accès à l'entrepreneuriat.
+- Mettre chaque année en avant un thème de santé publique pour sensibiliser les habitants.
+- Créer des aides et financements spécifiques pour faciliter l'installation des professionnels de santé.
+- Créer de nouvelles Maisons urbaines de santé dans les quartiers.
+- Augmenter le nombre de places de stationnement pour les personnes à mobilité réduite.
+- Adapter le mobilier urbain pour le rendre accessible à tous.

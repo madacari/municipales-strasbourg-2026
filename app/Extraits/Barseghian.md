@@ -1,0 +1,99 @@
+- Encadrement des loyers sur toute la ville
+- Régulation des meublés de tourisme et lutte renforcée contre les logements vacants
+- Mise en place d'un permis de louer dans les quartiers où se concentrent les logements indignes
+- Création d'une brigade municipale du logement pour faire respecter la réglementation
+- Faciliter l'accès à la propriété pour les ménages modestes, à prix maîtrisé et sans spéculation, grâce au bail réel solidaire
+- Construction de 3000 logements par an dans l'Eurométropole, dont près de la moitié de logements sociaux répartis équitablement sur le territoire
+- Atteindre 75 % de produits bio, locaux et de saison dans les cantines scolaires
+- Création de cuisines centrales municipales pour les cantines
+- Soutien aux supermarchés coopératifs et aux coopératives alimentaires gérées par les habitants
+- Garantir le droit aux vacances pour que tous les enfants puissent s'évader quelques jours par an
+- Ouverture des cours d'écoles le week-end et durant les vacances pour offrir des espaces de fraîcheur, de loisirs et de respiration
+- Implantation de commerces de proximité, tiers-lieux, cafés et marchés pour faire vivre les quartiers
+- Renforcement des services publics, notamment à la Montagne-Verte, la Musau, Cronenbourg nord et la Cité de l'Ill
+- Garantie d'un accueil inconditionnel dans les services publics
+- Création de cantines de quartier intergénérationnelles proposant des repas sains à petit prix
+- Gratuité des 30 premiers mètres cubes d'eau pour tous, puis tarification solidaire et progressive
+- Création d'un revenu de solidarité jeunes pour les 18-25 ans sans emploi, sans formation, sans aide sociale ni soutien familial
+- Création de places d'hébergement pérennes supplémentaires avec un accompagnement social renforcé
+- Création d'un Conseil des aînés dès 65 ans
+- Création d'un Conseil des jeunes de 15 à 25 ans en articulation avec le Conseil des jeunes existant (11-15 ans)
+- Mise en place de conciergeries solidaires dans chaque quartier avec accès à des services du quotidien, des équipements partagés et des petits travaux d'adaptation pour bien vieillir chez soi
+- Aménagement des espaces publics pour tous les âges avec des bancs confortables, des fontaines à eau, des jeux pour enfants et des toilettes publiques accessibles dans toute la ville
+- Création d'un lieu ressource dédié aux 16-30 ans pour l'accès à l'emploi, la formation et la santé mentale, ainsi que des lieux gérés par les jeunes
+- Garantie de l'accès aux droits grâce à des démarches administratives simplifiées et des canaux de communication non numériques
+- Gratuité des fournitures scolaires à la rentrée
+- Création d'une Maison de la Parentalité pour offrir ressources, écoute et soutien aux parents, avec une attention particulière aux familles monoparentales
+- Création de nouvelles maisons de la petite enfance et amélioration des conditions de travail des professionnels
+- Mise en place d'une mutuelle communale pour une couverture santé à prix abordable
+- Création de nouvelles maisons urbaines de santé et de centres de santé municipaux mobiles pour lutter contre les déserts médicaux
+- Création d'une maison dédiée à la santé mentale des étudiants
+- Développement du sport-santé pour prévenir les maladies chroniques et de l'ordonnance verte pour réduire l'exposition aux perturbateurs endocriniens
+- Mise en place d'ateliers et activités en pleine nature pour le bien-être mental et le lien à l'environnement
+- Protection des habitants contre les polluants, les pesticides et les pollutions sonores, et actions en faveur d'un air respirable et d'une eau saine
+- Priorité à l'économie sociale et solidaire au service de la justice sociale et de l'environnement
+- Encadrement des loyers des commerces pour favoriser la diversité commerciale
+- Renforcement des chantiers d'insertion pour permettre l'autonomie durable des personnes en difficulté
+- Lutte contre l'ubérisation : soutien à des alternatives éthiques aux plateformes en ligne et création d'une Maison des livreurs et livreuses
+- Extension des réseaux de chaleur à tous les quartiers pour fournir une énergie locale, renouvelable et à prix maîtrisé
+- Modernisation de l'éclairage public
+- Élaboration d'une stratégie industrielle à horizon 2050 construite avec les acteurs économiques et les syndicats
+- Rénovation énergétique de 8000 logements par an pour éliminer les passoires thermiques
+- Suppression des écrans publicitaires numériques et réduction de la publicité dans l'espace public
+- Végétalisation des espaces publics et création d'itinéraires ombragés pour résister aux canicules
+- Création de sites de baignade sécurisés et gratuits à la Montagne-Verte et à la presqu'île Malraux
+- Création d'une Maison de l'écologie populaire avec les associations des quartiers pour valoriser les initiatives de transition juste
+- Renforcement de la protection et restauration de la ceinture verte pour préserver la biodiversité
+- Protection des espèces sauvages grâce à des aménagements urbains prenant en compte la biodiversité
+- Création de nouveaux parcs au Neuhof, à Cronenbourg et à Hautepierre
+- Mise en place d'actions de médiation pour permettre aux enfants de comprendre la faune locale
+- Promotion d'une alimentation moins carnée et végétale, en faveur du bien-être animal et de la planète
+- Création d'un dispensaire vétérinaire municipal pour soigner les animaux domestiques
+- Développement de nouvelles coopérations avec les territoires voisins des deux côtés du Rhin en matière de mobilités, de culture et de bilinguisme
+- Création d'un Parlement du Rhin pour préserver le fleuve et les écosystèmes avec les voisins allemands et suisses
+- Création d'un tiers-lieu européen dédié à la presse libre et indépendante et à la lutte contre la désinformation
+- Proposition d'une visite des institutions européennes à chaque enfant au cours de sa scolarité
+- Création d'un Prix pour les libertés académiques et renforcement du partenariat avec l'Université
+- Développement de logements étudiants accessibles et de services publics adaptés à leurs besoins
+- Valorisation de l'altérité alsacienne et de l'interculturalité comme levier de cohésion sociale
+- Extension du Réseau express métropolitain (REME) vers Offenbourg en Allemagne avec des tarifs harmonisés
+- Mise en place d'un réseau de bus étendu circulant 24h/24 et 7j/7
+- Gratuité des bus, trams et Vélhop pour les 18-25 ans sans ressources et pour les personnes aux revenus les plus faibles
+- Carnet de 10 tickets de transports en commun à moitié prix pour les 65 ans et plus
+- Objectif zéro mort et zéro blessé grave sur les routes, avec une ville limitée à 30 km/h hors grands axes
+- Priorité aux piétons et aux personnes les plus vulnérables dans les espaces publics
+- Extension du tramway vers le nord, entre le centre-ville et le quartier des Écrivains à Schiltigheim
+- Transformation des grandes artères en lieux de vie avec plus de place pour les transports en commun, le vélo, la marche et la végétation, notamment route de Schirmeck, avenue des Vosges, avenue du Rhin et route d'Oberhausbergen
+- Réaménagement de la gare à 360 degrés pour faciliter les correspondances entre trains, trams, bus, vélos et automobiles
+- Développement d'une ville cyclable avec de nouveaux stationnements vélos et aménagements cyclables sécurisés
+- Abonnement de stationnement résident en voirie à partir de 5 euros par mois pour les plus modestes
+- Attribution de 12 jours de stationnement en voirie gratuit chaque année pour chaque habitant
+- Formation de 100 % des écoliers au savoir-rouler à vélo
+- Rénovation des équipements sportifs de proximité
+- Organisation d'un sommet du sport réunissant l'ensemble des acteurs pour construire une ambition partagée
+- Amélioration de l'accessibilité des équipements et activités aux personnes en situation de handicap
+- Mise en place d'activités sportives gratuites et de plein air dans les parcs, animées par des coachs en partenariat avec les associations sportives
+- Accès gratuit à des activités artistiques sur ordonnance pour compléter les parcours de soin en santé mentale
+- Lutte contre les violences et discriminations sexistes, racistes, antisémites et LGBTIphobes
+- Campagne de sensibilisation et de dépistage de l'endométriose
+- Faire de la collectivité un employeur exemplaire en matière de lutte contre les discriminations
+- Mise en place d'un Conseil de l'accessibilité pour poursuivre la mise en oeuvre de la Charte Ville et Handicap
+- Développement d'une offre culturelle et artistique ouverte aux créations des artistes locaux et aux habitants
+- Garantir trois expériences culturelles par an pour chaque enfant
+- Soutien aux artistes à travers des oeuvres d'art dans l'espace public
+- Réouverture du théâtre de Hautepierre
+- Création d'une nouvelle médiathèque au Port-du-Rhin avec une dimension jeunesse et franco-allemande, et des espaces lecture dans chaque quartier
+- Organisation d'un grand festival culturel populaire de juin à septembre
+- Rénovation de l'Opéra national du Rhin et du Palais des fêtes
+- Maintien de la culture comme deuxième budget de la ville
+- Mise en place d'une police municipale de proximité avec un poste mobile tournant dans les différents quartiers
+- Création d'un réseau étendu de lieux refuges pour les victimes de violences sexistes et sexuelles
+- Augmentation du nombre de policiers municipaux et d'équipes de médiation dans l'espace public
+- Renforcement des sanctions contre les dépôts sauvages et les incivilités
+- Organisation de conventions citoyennes thématiques, la première dédiée à la gestion et la réduction des déchets et à l'avenir de l'usine d'incinération
+- Mise en place de pétitions citoyennes permettant de déclencher des référendums d'initiative citoyenne, ouverts aux résidents étrangers et aux plus de 16 ans
+- Renouvellement des assemblées de quartier avec un comité d'animation composé de citoyens tirés au sort et de représentants d'associations de quartier
+- Organisation de revues de projets régulières dans tous les quartiers pour améliorer la transparence et l'accès à l'information
+- Mise en place de permanences mensuelles et de permanences mobiles des élus dans l'espace public
+- Création d'un médiateur municipal indépendant et gratuit pour faciliter le dialogue avec la collectivité
+- Organisation d'ateliers d'urbanisme pour co-construire les grands projets de quartier, comme la rénovation de la Place de l'Homme de Fer, la création du Parc de Haguenau ou la restructuration de la Place de Bordeaux
