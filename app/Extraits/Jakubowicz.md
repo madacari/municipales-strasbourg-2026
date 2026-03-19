@@ -1,0 +1,61 @@
+- Mettre en place un forfait stationnement universel à 15 € par mois pour professionnels, salariés, résidents, aidants familiaux et cadres associatifs
+- Créer un forfait « pause déjeuner » à 2 € pour 3 heures entre 11h30 et 14h30 au centre-ville
+- Rendre les parkings en ouvrage plus accessibles et étudier leur gratuité les mardis et jeudis après-midi
+- Revenir aux tarifs horaires de stationnement d'avant mai 2023
+- Imposer des études d'impact économique obligatoires avant travaux affectant les commerces
+- Mettre en place une concertation préalable et une compensation financière rapide des pertes pour les commerces impactés par des travaux
+- Mobiliser le foncier municipal pour proposer des loyers modérés aux commerces
+- Proposer des prêts à taux zéro et des commerces-test pour les indépendants
+- Créer un guichet unique pour simplifier les démarches des commerçants
+- Créer un fonds de soutien à la modernisation et aux transitions des commerces
+- Lancer un plan d'adaptation des bâtiments scolaires au changement climatique : végétalisation des cours, points d'eau extérieurs, protections solaires, ventilation et rafraîchissement des classes
+- Moderniser et entretenir durablement les équipements scolaires
+- Ouvrir des cantines solidaires y compris pendant certaines vacances scolaires
+- Assurer un service minimum d'accueil les jours de grève pour les familles sans solution
+- Ouvrir les écoles et cours le week-end avec des activités adaptées
+- Mettre en place un plan de circulation global et par quartier pour fluidifier le trafic
+- Installer des feux tricolores pilotés par intelligence artificielle sur les grands axes pour réduire les bouchons en temps réel
+- Réduire de moitié le temps d'attente des trams et bus
+- Élargir les horaires des transports en commun
+- Généraliser l'arrêt à la demande dans les transports après 22 h
+- Séparer les flux piétons et vélos par des aménagements dédiés
+- Renforcer le service de vélos en libre-service
+- Donner la priorité aux piétons dans l'espace public
+- Installer des radars antibruit
+- Organiser un « mois bas carbone » annuel avec animations et bilans gratuits
+- Adopter par référendum un éco-pacte municipal fixant des objectifs écologiques chiffrés
+- Ne pas activer les étapes facultatives suivantes de la zone à faibles émissions
+- Réallouer les crédits prévus pour l'extension de la ZFE à l'accompagnement des habitants ayant déjà dû changer de véhicule
+- Garantir la stabilité fiscale sur tout le mandat avec zéro augmentation des impôts locaux
+- Mobiliser les financements partenaires (État, Europe) pour financer les projets municipaux
+- Créer un fonds d'investissement alimenté par les capitaux des satellites de la Ville (SEM, SPL) pour soutenir les acteurs locaux
+- Mobiliser davantage de places d'hébergement d'urgence temporaires en utilisant le patrimoine municipal et des solutions modulaires
+- Donner une attention prioritaire aux familles avec enfants dans l'hébergement d'urgence avec accompagnement social renforcé, en visant zéro enfant à la rue
+- Renforcer la prévention des expulsions et remettre sur le marché des logements vacants rénovés, via un parcours de rénovation avec garantie locative ou taxation dissuasive
+- Rétablir un arrêté anti-mendicité agressive ciblé dans les secteurs et périodes concernés par des phénomènes organisés ou agressifs
+- Construire 1 500 logements étudiants à Port du Rhin et Starlette
+- Stopper la surdensification en cœur d'îlot au profit de projets mieux intégrés et abordables
+- Lancer les études sur l'enfouissement partiel de la M35 pour libérer du foncier permettant la construction d'au moins 15 000 logements supplémentaires
+- Mener un audit du foncier disponible pour une vision globale de l'aménagement de la ville
+- Augmenter l'offre de logements pour faire baisser les loyers par l'effet de marché
+- Recruter 50 policiers municipaux supplémentaires
+- Construire un hôtel de police municipale
+- Renforcer le déploiement de la vidéoprotection et installer des bornes d'appel d'urgence « SOS » dans l'espace public, les stations et arrêts de transports
+- Créer des patrouilles mobiles tactiques et des antennes fixes ou mobiles de police municipale dans les quartiers pour intervenir rapidement sur les points sensibles
+- Rétablir l'éclairage public toute la nuit avec éclairage intelligent
+- Créer une police métropolitaine des transports
+- Mettre en place des navettes de quartier, dont celle de la Robertsau, pour limiter les trajets isolés le soir
+- Créer une brigade municipale de la propreté
+- Organiser des grands nettoyages de quartier
+- Poursuivre systématiquement les dépôts sauvages grâce aux caméras
+- Améliorer l'espace public avec éclairage LED, mobilier urbain et poubelles adaptés
+- Élargir les horaires d'ouverture des musées et bibliothèques en soirée et le dimanche
+- Renforcer le soutien aux associations culturelles et à la pratique amateur
+- Lancer un plan pluriannuel de modernisation des gymnases, stades et piscines
+- Équiper tous les clubs de vestiaires et tribunes adaptés au sport féminin, avec des solutions modulaires rapides
+- Créer des pôles sportifs de proximité et espaces en accès libre dans les quartiers
+- Rénover le Hall Rhénus
+- Revoir le tracé du projet de tram Nord pour mieux connecter zones d'habitat et d'emploi
+- Réaliser l'extension de la ligne C du tramway au Stockfeld
+- Corriger les points noirs de circulation liés aux aménagements récents : secteur Halles, Pont d'Anvers
+- Développer les parkings-relais en articulation avec les bus express

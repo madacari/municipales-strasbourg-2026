@@ -1,0 +1,51 @@
+- Encadrer les loyers commerciaux et mettre en place un observatoire des loyers commerciaux
+- Instaurer des loyers variables en fonction du chiffre d'affaires pour les locaux commerciaux dépendant de la Ville
+- Limiter drastiquement les meublés touristiques type Airbnb avec renforcement des contrôles et amendes allant jusqu'à 20 000 €, pour freiner la pression du surtourisme
+- Rendre gratuites les fournitures scolaires pour les élèves de maternelle et élémentaire dès septembre 2026
+- Poursuivre la végétalisation des cours d'école
+- Municipaliser la production des repas scolaires avec création d'une cantine centrale municipale en liaison chaude, offrant une alimentation plus locale, bio et qualitative
+- Instaurer une première tranche de tarification sociale à 0 € pour les services périscolaires, cantine comprise
+- Soutenir l'accès au sport féminin sur le temps périscolaire
+- Mettre en place un grand plan de lutte contre l'inceste et les violences sexuelles envers les enfants
+- Étendre la gratuité des transports en commun aux personnes précaires et aux moins de 25 ans
+- Installer des capteurs fixes de pollution, notamment près des écoles et des grands axes
+- Transformer l'avenue du Rhin en 2x1 voie et mobiliser la police municipale pour faire respecter l'arrêté interdisant le transit des poids lourds
+- Mettre en place un moratoire sur la ZFE tant qu'elle n'aura pas évolué vers un système juste et efficace
+- Exiger davantage de moyens de l'État pour compenser la baisse des dotations aux collectivités
+- Augmenter certaines recettes de façon ciblée en demandant un effort accru aux plus aisés (tourisme, croisière, etc.)
+- Créer plus de 300 places d'hébergement d'urgence
+- Rendre public un inventaire des logements vacants et créer une brigade du logement vacant
+- Prendre un arrêté interdisant les expulsions sans solutions de relogement
+- Mener une politique volontariste de réquisition et de mise à disposition d'équipements publics pour le logement
+- Créer une délégation d'élu·e dédiée aux enfants à la rue et mettre en place une procédure de signalement et prise en charge, incluant la mise à l'abri dans les écoles en dehors des horaires d'ouverture
+- Ne pas rétablir l'arrêté anti-mendicité
+- Interdire les dispositifs anti-SDF dans le mobilier urbain
+- Construire 1 500 logements sociaux par an
+- Rendre le Plan local d'urbanisme plus ambitieux en augmentant les pourcentages de logements sociaux à produire au-delà des taux planchers légaux
+- Réviser les zonages de mixité sociale inscrits au PLU pour mieux répartir la production de logements sociaux
+- Encadrer les loyers du parc privé
+- Voter en faveur du gel des loyers du parc social
+- S'opposer à la hausse des loyers des résidences universitaires au sein des conseils d'administration du CROUS
+- Généraliser le Bail Réel Solidaire pour garantir un accès durable à la propriété pour les ménages modestes
+- Encadrer les prix de vente immobilière avec une « charte promoteur » encourageant la production de logements abordables
+- Recentrer la police municipale sur la proximité, la médiation et la prévention, sans armes létales
+- Mieux rémunérer et mieux former les agents de la police municipale, avec un plan de carrière et une formation à la désescalade et à la gestion non-violente des conflits
+- Défendre un moratoire sur les caméras de vidéosurveillance et privilégier une présence humaine de terrain, notamment par un renforcement massif des médiateurs et médiatrices de rue
+- Intégrer la santé mentale à la politique de tranquillité publique
+- Co-construire avec des associations de femmes un dispositif d'aide discrète aux personnes harcelées dans l'espace public
+- Pérenniser l'arrêt à la demande dans le bus de 22h à 6h du matin
+- Mener des campagnes de prévention du harcèlement de rue et des violences sexistes et sexuelles, y compris par des annonces sonores aux arrêts de transport en commun
+- Mettre à disposition des lieux vacants pour les acteurs culturels
+- Créer un tiers-lieu LGBTQIA+
+- Structurer la filière du jeu vidéo
+- Créer un espace dédié à la culture hip-hop à l'Elsau
+- Mettre en place un opéra populaire du Rhin avec une tarification solidaire
+- Lancer un plan massif de rénovation des équipements sportifs dans les quartiers populaires
+- Favoriser l'apprentissage de la natation dès le plus jeune âge
+- Renforcer la pratique du sport inclusive pour les personnes en situation de handicap et soutenir les clubs handisports
+- Développer le réseau de tramway en priorisant le tram Nord desservant le quartier des Écrivains, le centre-ville de Schiltigheim et la gare de Strasbourg
+- Étendre les tramways C vers Stockfeld, F vers le Port du Rhin, et E vers le nord de la Robertsau
+- Limiter la vitesse à 30 km/h dans toute la ville
+- Rendre le Vel'hop gratuit pour les plus précaires et développer des ateliers municipaux de réparation de vélos
+- Doubler le tarif de stationnement pour les véhicules lourds et polluants type SUV et instaurer une première tranche gratuite pour les résidents les plus précaires
+- Créer massivement des stationnements vélo et poursuivre le développement des parkings-relais

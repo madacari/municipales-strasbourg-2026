@@ -1,21 +1,51 @@
-- Créer des lieux d'accueil pour jeunes parents dans chaque quartier, accompagnant les familles de la déclaration de grossesse jusqu'à l'adolescence de l'enfant.
-- Instaurer un passeport du jeune citoyen permettant aux élèves de découvrir les institutions et l'histoire de Strasbourg, ainsi que les valeurs républicaines et européennes.
-- Investir 100 millions d'euros dans la rénovation des infrastructures sportives de la ville.
-- Réaliser un état des lieux complet des infrastructures sportives pour identifier et résoudre les problèmes de sécurité.
-- Remettre en état l'éclairage des terrains de sport, notamment ceux qui ne sont plus utilisables de nuit.
-- Rénover les gymnases en mauvais état, notamment le gymnase Herrade (chauffage défaillant, sanitaires hors service).
-- Soutenir le projet d'Arena pour le club de basket professionnel de Strasbourg.
-- Repenser l'accessibilité de la ville en concertation avec les personnes concernées, en passant d'une logique d'adaptation à une logique fonctionnelle des aménagements.
-- Candidater au Access City Award, distinction européenne récompensant la ville la plus accessible.
-- Créer des maisons intergénérationnelles logeant étudiants et personnes âgées sous le même toit, avec des loyers compétitifs pour les étudiants en échange de quelques heures passées avec les aînés.
-- Instaurer un abonnement mensuel de transports en commun à 1 euro pour les personnes de plus de 65 ans.
-- Investir dans la rénovation de logements étudiants, en priorité dans le quartier Starlette et la tour de chimie.
-- Rendre la BNU accessible 24h/24, ou à défaut la Médiathèque André-Malraux.
-- Créer un conseil des droits et devoirs pour les familles, comme étape de dialogue supplémentaire avant la justice.
-- Créer une charte d'amorçage pour soutenir l'entrepreneuriat des jeunes.
-- Travailler avec les banques locales et les Chambres de commerce pour faciliter l'accès à l'entrepreneuriat.
-- Mettre chaque année en avant un thème de santé publique pour sensibiliser les habitants.
-- Créer des aides et financements spécifiques pour faciliter l'installation des professionnels de santé.
-- Créer de nouvelles Maisons urbaines de santé dans les quartiers.
-- Augmenter le nombre de places de stationnement pour les personnes à mobilité réduite.
-- Adapter le mobilier urbain pour le rendre accessible à tous.
+- Créer des villages éducatifs et intergénérationnels dans chaque quartier pour accompagner les familles, de la déclaration de grossesse jusqu'à l'adolescence, et renforcer l'accompagnement scolaire et l'aide aux devoirs
+- Instaurer un passeport du jeune citoyen permettant aux élèves de découvrir les institutions et l'histoire de la ville
+- Investir 100 millions d'euros dans la rénovation et la création d'infrastructures sportives
+- Soutenir le projet d'une Arena pour accueillir de grands événements sportifs internationaux
+- Transformer la Rotonde en pôle dédié au handball féminin et aux cultures urbaines
+- Rendre la ville accessible aux personnes à mobilité réduite avec des aménagements fonctionnels conçus avec les personnes concernées, un mobilier urbain adapté et davantage de places de stationnement PMR
+- Candidater au Access City Award (distinction européenne de la ville la plus accessible)
+- Créer des maisons intergénérationnelles logeant étudiants et aînés sous le même toit, avec loyers compétitifs en échange de temps passé avec les séniors
+- Instaurer un abonnement mensuel de transports en commun à 1 € pour les plus de 65 ans
+- Développer et investir dans la rénovation de logements étudiants, avec le quartier Starlette et la tour de chimie comme priorités
+- Rendre la BNU accessible 24h/24, ou à défaut la Médiathèque André-Malraux
+- Créer un conseil des droits et devoirs pour les familles, comme étape de dialogue avant la justice
+- Soutenir l'entrepreneuriat des jeunes via une charte d'amorçage et un travail avec les banques locales et les chambres de commerce pour faciliter l'accès au financement
+- Mettre chaque année en avant un thème de santé publique pour sensibiliser la population
+- Créer des aides et financements spécifiques pour l'installation de professionnels de santé
+- Créer de nouvelles maisons urbaines de santé dans les quartiers
+- Doubler les effectifs et les moyens de la police municipale, notamment pour sécuriser le centre-ville et enrayer la fuite vers les zones commerciales périphériques
+- Investir dans la propreté du centre-ville
+- Organiser des événements sportifs et culturels en lien avec les commerçants pour dynamiser l'activité commerciale et hôtelière
+- Instaurer la gratuité du stationnement entre 12h et 14h pour soutenir les restaurateurs
+- Mobiliser le patrimoine immobilier pour préserver le commerce indépendant face aux grandes enseignes
+- Créer de nouvelles places en crèche et en périscolaire
+- Lancer un programme de rénovation thermique et de modernisation des écoles
+- Mettre en place des cuisines de production locales pour la restauration scolaire avec des circuits courts, mutualisées avec les collèges
+- Supprimer les points de congestion volontaires, réexaminer les points critiques (pont d'Anvers, avenue de Colmar, certains quais), supprimer les aménagements bloquants et synchroniser les feux de circulation pour réduire la pollution
+- Créer de nouvelles pistes cyclables sécurisées sans détériorer les flux automobiles
+- Revoir la ZFE jugée inapplicable et inefficace, avec un nouveau calendrier défini en concertation et une évaluation publique annuelle
+- Ne pas augmenter la fiscalité locale durant le mandat
+- Hiérarchiser les investissements sur les priorités : sécurité, écoles, mobilités et équipements publics
+- Garantir l'hébergement d'urgence pour les familles avec enfants afin qu'aucun mineur ne dorme à la rue
+- Rétablir l'arrêté contre la mendicité agressive
+- Remobiliser les logements utilisés pour la location touristique de type Airbnb
+- Réhabiliter en urgence le parc de logements publics existants
+- Inciter les propriétaires à remettre leurs logements vacants sur le marché via des aides ciblées aux travaux
+- Définir un plan d'urbanisation intégrant logement social, logement étudiant et logement intergénérationnel, avec des logements adaptés aux séniors, respectueux de l'identité des quartiers
+- Ne pas reconduire l'encadrement des loyers, jugé inefficace
+- Travailler avec la police nationale pour lutter contre les points de deal, les violences et les incivilités
+- Déployer la vidéoprotection intelligente avec détection des comportements suspects dans les secteurs sensibles et les transports
+- Installer un éclairage public 100 % LED intelligent pour améliorer la sécurité et la performance énergétique
+- Appliquer la tolérance zéro face aux dépôts sauvages, tags et dégradations, avec verbalisation systématique
+- Créer une police métropolitaine des transports pour sécuriser trams et bus
+- Renforcer la présence humaine en soirée dans les secteurs les plus fréquentés
+- Créer des îlots de sécurité sur des places stratégiques avec présence permanente des forces de l'ordre
+- Créer un festival européen de musique classique consacré aux jeunes talents
+- Créer un musée de la civilisation européenne
+- Rénover l'Opéra dans une enveloppe budgétaire maîtrisée en préservant la salle à l'italienne
+- Inscrire le futur tram Nord dans une vision globale incluant une gare à 360° et la requalification de la M35 en boulevard urbain
+- Organiser une consultation publique sur le tracé du tram Nord
+- Créer un RING-Tram structurant permettant un accès direct au Nouvel Hôpital Civil et à la faculté de médecine
+- Fixer le stationnement résident à 15 € par mois
+- Créer de nouveaux parkings en ouvrage pour soulager la voirie et faciliter l'accès aux commerces
