@@ -84,27 +84,7 @@ function shuffle(arr) {
 // --- Init ---
 
 function computeMaxExtraits() {
-    const withAllies = includeAlliesCheckbox.checked;
-    if (withAllies) {
-        return Math.min(...CANDIDATES.map(c => {
-            if (c.ally && extraitsData[c.ally] && extraitsData[c.ally].length > 0) {
-                const maxFromMain = Math.floor(extraitsData[c.name].length / 0.8);
-                const maxFromAlly = Math.floor(extraitsData[c.ally].length / 0.2);
-                return Math.min(maxFromMain, maxFromAlly);
-            }
-            return extraitsData[c.name].length;
-        }));
-    }
     return Math.min(...candidates.map(c => extraitsData[c].length));
-}
-
-function updateMaxExtraits() {
-    maxExtraits = computeMaxExtraits();
-    maxExtraitsEl.textContent = maxExtraits;
-    numExtraitsInput.max = maxExtraits;
-    if (parseInt(numExtraitsInput.value, 10) > maxExtraits) {
-        numExtraitsInput.value = maxExtraits;
-    }
 }
 
 async function init() {
@@ -137,7 +117,8 @@ function buildQuiz(count) {
         if (!candidates.includes(c.name)) continue;
 
         if (withAllies && c.ally && extraitsData[c.ally] && extraitsData[c.ally].length > 0) {
-            const allyCount = count >= 3 ? Math.round(count * 0.2) : 0;
+            const allyPool = extraitsData[c.ally].length;
+            const allyCount = Math.min(count >= 3 ? Math.round(count * 0.2) : 0, allyPool);
             const mainCount = count - allyCount;
 
             const mainShuffled = shuffle(extraitsData[c.name]);
@@ -304,10 +285,6 @@ numExtraitsInput.addEventListener('input', () => {
     const v = parseInt(numExtraitsInput.value, 10);
     if (v > maxExtraits) numExtraitsInput.value = maxExtraits;
     if (v < 1) numExtraitsInput.value = 1;
-});
-
-includeAlliesCheckbox.addEventListener('change', () => {
-    updateMaxExtraits();
 });
 
 // --- Start ---
