@@ -1,20 +1,50 @@
-- Créer une grande gare urbaine en hauteur, structurée autour de mezzanines de services et d'accès direct aux quais, pour absorber l'augmentation du nombre de voyageurs et mieux connecter train, tram, bus, vélo et voiture
-- Transformer la M35 en lien urbain avec réduction progressive du trafic automobile, développement de transports en commun et création de continuités paysagères et piétonnes reliant les quartiers
-- Refondre le stationnement résidentiel avec des tarifs mensuels modulés selon les revenus et les zones, entre 5 et 20 euros
-- Maintenir la gratuité des 30 premières minutes de stationnement en voirie
+- Créer une grande gare urbaine en hauteur, structurée autour de mezzanines de services et d'accès direct aux quais, connectant train, tram, bus, vélo et voiture
+- Transformer la M35 en lien urbain avec réduction progressive du trafic automobile, développement de transports en commun, création de continuités paysagères et piétonnes entre les quartiers et plantation forestière sur les abords réaménagés
+- Mettre en place un stationnement résidentiel avec tarifs mensuels modulés selon les revenus et les zones, entre 5 et 20 euros
+- Instaurer la gratuité du stationnement de courte durée en voirie (30 premières minutes en général, une heure et demie dans l'ellipse insulaire passée en zone violette)
 - Instaurer la gratuité des transports en commun pour les plus de 65 ans
 - Améliorer la desserte en bus dans tous les quartiers
-- Développer les parkings-relais
-- Développer les vélos en libre-service
-- Étendre le réseau de tram vers Schiltigheim, Bischheim et le sud du Neudorf
+- Développer les parkings-relais et les vélos en libre-service
+- Étendre le réseau de tramway vers Schiltigheim, Bischheim et le sud du Neuhof
+- Maintenir plusieurs points d'entrée dans la ville pour désengorger les axes de circulation et éviter la congestion
 - Appliquer l'objectif « 3-30-300 » : trois arbres visibles depuis chaque logement, 30 % de couverture arborée par quartier et un espace vert à moins de 300 mètres de chaque habitation
 - Végétaliser en priorité les abords des écoles, crèches, hôpitaux et Ehpad
-- Transformer les places trop minérales pour créer davantage d'ombre et d'îlots de fraîcheur
-- Déployer des refuges climatiques (parcs ombragés, églises…) accessibles en période de canicule dans chaque quartier
+- Transformer les places trop minérales et déployer des refuges climatiques (parcs ombragés, églises) accessibles en période de canicule dans chaque quartier, pour créer davantage d'ombre et d'îlots de fraîcheur
+- Viser une ville zéro émission à horizon 2050
+- Reprendre le déploiement de la ZFE avec une concertation poussée intégrant les contraintes de chacun
+- Sécuriser les itinéraires cyclables et piétons
 - Mettre en place l'encadrement des loyers
-- Lutter contre les meublés touristiques de type Airbnb
+- Renforcer les contrôles et faire appliquer la législation sur les meublés touristiques pour libérer des logements pour l'habitat permanent
 - Développer le bail réel solidaire pour faciliter l'accession à la propriété à prix abordable
+- Augmenter la construction de logements par un dialogue entre les acteurs du secteur
+- Inciter fiscalement les propriétaires à rénover leurs logements pour les remettre sur le marché
+- Utiliser le droit de préemption pour compléter l'offre de logement social
+- Renforcer l'offre d'hébergement d'urgence en mobilisant les bâtiments en attente de travaux
+- Développer des villages de transition pour mettre fin aux campements
+- Déployer un médiateur du logement pour accompagner les familles, notamment sur le non-recours aux droits existants
+- Renforcer les épiceries sociales et solidaires et développer les liens avec les producteurs locaux
+- Créer une Maison de la solidarité avec espace de stockage, cuisine partagée pour les maraudes et lieux d'accueil pour les personnes en difficulté
+- Augmenter les effectifs de la police municipale, renforcer les patrouilles dans les quartiers et y créer des antennes de proximité avec accueil direct pour habitants et commerçants
 - Renforcer la présence d'éducateurs et de médiateurs de rue
-- Créer une brigade dédiée à la sécurité dans les transports
-- Augmenter les effectifs de la police municipale
-- Rétablir l'éclairage public dans toutes les rues
+- Créer une brigade communale des transports au sein de la police municipale pour patrouiller sur le réseau de transport en commun
+- Remettre en état les caméras de vidéosurveillance inactives, en installer de nouvelles dans les lieux sous-équipés et activer la vidéo-verbalisation pour la sécurité routière et le stationnement dangereux
+- Rétablir l'éclairage public dans toutes les rues, poursuivre le passage aux LED économes et expérimenter le déclenchement automatique de l'éclairage par capteurs au passage des piétons
+- Installer des dispositifs de captation d'images dans les lieux de dépôts sauvages récurrents avec lecture des plaques d'immatriculation, augmenter les verbalisations et mener des campagnes de sensibilisation contre les déchets sauvages, notamment auprès des publics scolaires
+- Appliquer strictement la loi sur l'ivresse publique manifeste et les actes de délinquance du quotidien
+- Créer un guichet unique local des entreprises et du commerce pour simplifier les démarches administratives
+- Mettre en place un plan de sauvetage du centre-ville avec des aides pour l'installation de commerces indépendants et innovants et une lutte contre la vacance commerciale
+- Créer une application de e-commerce locale pour les achats, événements et services
+- Instaurer la gratuité des fournitures scolaires pour tous les enfants dès la rentrée de septembre 2026
+- Mener des travaux d'adaptation thermique des écoles, crèches et bâtiments accueillant des publics sensibles
+- Créer des espaces dédiés au sport et aux jeux, modulables et inclusifs, dans les cours d'écoles
+- Étendre les temps périscolaires avec des ateliers scientifiques, artistiques et sportifs
+- Favoriser l'école hors les murs avec des activités éducatives dans des lieux culturels et des espaces naturels
+- Lancer un audit des finances de la ville et de l'eurométropole dès l'entrée en fonction
+- Attirer les entreprises pour dégager de nouvelles marges de manœuvre financières
+- Mettre en place un plan pluriannuel de rénovation et de modernisation des équipements sportifs en lien avec les clubs
+- Installer du mobilier urbain dédié à la pratique sportive
+- Sécuriser les clubs sportifs par des conventions partenariales avec la ville et encourager les partenariats entre clubs sportifs et établissements scolaires
+- Maintenir le budget de la culture sans diminution
+- Organiser un mouvement culturel permanent décliné au fil des saisons : festivals au printemps, plages urbaines en été, création et innovation en automne, marché de Noël en hiver
+- Lancer un pôle collaboratif autour d'un skate-park, d'un quartier street art et d'un écosystème économique dédié aux industries créatives
+- Faire du FARSe un haut lieu des arts de la rue avec une programmation pluridisciplinaire et internationale
